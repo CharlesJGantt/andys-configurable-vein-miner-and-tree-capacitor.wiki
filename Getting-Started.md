@@ -2,7 +2,7 @@
 
 ## Before you install
 
-Andy's Configurable Vein Miner and Tree Capacitor 2.1.0 requires Minecraft Bedrock Edition 1.26.30 or newer. It is a behavior-only pack:
+Andy's Configurable Vein Miner and Tree Capacitor 2.2.1 requires Minecraft Bedrock Edition 1.26.30 or newer. It is a behavior-only pack:
 
 - no resource pack is required;
 - no experimental gameplay switch is required;
@@ -12,7 +12,7 @@ Andy's Configurable Vein Miner and Tree Capacitor 2.1.0 requires Minecraft Bedro
 
 ## Install on Windows, Android, or iOS
 
-1. Download `Andys Configurable Vein Miner and Tree Capacitor 2.1.0.mcaddon` from the official CurseForge project or GitHub release.
+1. Download `Andys Configurable Vein Miner and Tree Capacitor 2.2.1.mcaddon` from the official CurseForge project or GitHub release.
 2. Check that the filename ends in `.mcaddon`. A browser must not change it to `.zip` or `.mcaddon.zip`.
 3. Do not extract or recompress the file.
 4. Open the file with Minecraft.
@@ -26,7 +26,7 @@ Andy's Configurable Vein Miner and Tree Capacitor 2.1.0 requires Minecraft Bedro
 12. Enable only the groups you want available in this world.
 13. Start the world.
 
-The world stores the pack and its chosen settings. In multiplayer, those world settings apply to every player.
+The world stores the pack and its chosen settings. In multiplayer, those world settings apply to every player. Hosted dedicated servers can instead use the operator menu or server-console commands described in [[Dedicated Server Configuration|Dedicated-Server-Configuration]].
 
 ### Why there are two entries
 
@@ -64,12 +64,13 @@ The connected blocks should process as a short visible wave and each additional 
 
 ## Everyday controls
 
-There is no chat command or custom item.
+There is no command or custom item required for normal mining. Version 2.2.1 includes operator-only administration commands for dedicated servers.
 
 - **Start:** crouch before breaking the first enabled block with the correct tool.
 - **Continue:** remain crouched and keep the same tool in the main hand.
 - **Stop:** release crouch, change the held item, leave the dimension, or let the tool break.
-- **Configure:** edit the world, open its active behavior packs, select the pack's gear/settings button, and change switches.
+- **Configure locally or on a Realm:** edit the world, open its active behavior packs, select both gear/settings buttons, and change switches.
+- **Configure a dedicated server:** run `/scriptevent andy_vmtc:config` as an operator or use the hosted server console.
 
 A visible `|` means a switch is enabled. `O` means disabled.
 
@@ -79,7 +80,7 @@ A visible `|` means a switch is enabled. `O` means disabled.
 2. Exit the world and close Minecraft.
 3. Open the newest official `.mcaddon`.
 4. Allow Minecraft to update the existing pack.
-5. Edit the world and confirm version **2.1.0** appears on the active behavior pack.
+5. Edit the world and confirm version **2.2.1** appears on the active behavior pack.
 6. Recheck its settings. All newly added switches start off.
 7. Test in a copy of the world before resuming normal play.
 

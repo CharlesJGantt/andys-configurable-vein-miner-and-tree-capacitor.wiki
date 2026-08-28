@@ -6,6 +6,7 @@
 - [[Supported Blocks and Tools|Supported-Blocks-and-Tools]]
 - [[Durability, Drops, and Performance|Durability-Drops-and-Performance]]
 - [[Compatibility and Troubleshooting|Compatibility-and-Troubleshooting]]
+- [[Dedicated Server Configuration|Dedicated-Server-Configuration]]
 - [[License and Creator Permissions|License-and-Creator-Permissions]]
 
 ## Official links

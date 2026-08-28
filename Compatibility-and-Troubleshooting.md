@@ -12,7 +12,7 @@
 | Single-player | Yes |
 | Local multiplayer | Yes |
 | Realms | Supported when the Realm accepts the pack and Script API version |
-| Dedicated Bedrock servers | Supported when the server loads the behavior pack and Script API |
+| Dedicated Bedrock servers | Supported, including native operator and hosted-console configuration |
 | Dimensions | Overworld, Nether, and End |
 | Required companion add-ons | None |
 
@@ -50,7 +50,7 @@ Unknown content is ignored safely. Support is not guaranteed for every third-par
 ### The add-on does nothing
 
 1. Confirm both Main Pack (1 of 2) and Required Block Settings (2 of 2) are active on the correct world.
-2. Confirm both active entries show version 2.1.0.
+2. Confirm both active entries show version 2.2.1.
 3. Open the appropriate gear/settings menu and turn on at least one group.
 4. Verify a visible `|` appears for that group.
 5. Hold the correct tool.
@@ -127,7 +127,7 @@ Confirm the enchantment is on the exact tool that remained in the main hand. Min
 1. Back up important worlds.
 2. Remove the installed copy under **Settings → Storage → Behavior Packs**.
 3. Restart Minecraft.
-4. Import the 2.1.0 file.
+4. Import the 2.2.1 file.
 5. Edit the world, reactivate the pack if needed, and recheck all settings.
 
 Removing the installed cache does not remove the original download, but it can affect worlds relying on that installed copy until the new version is imported.
@@ -138,6 +138,10 @@ Removing the installed cache does not remove the original download, but it can a
 - Verify the host supports Minecraft Bedrock 1.26.30 and the required stable Script API module.
 - Re-upload a tested copy of the world if the active pack was not transferred.
 - Confirm server policy permits script behavior packs.
+
+### A hosted server cannot access the gear icons
+
+Use the native server administration included in version 2.2.1. Run `scriptevent andy_vmtc:help` in the hosting panel or server console. An in-game operator can run `/scriptevent andy_vmtc:config` to open the paged menu. See [[Dedicated Server Configuration|Dedicated-Server-Configuration]].
 
 ## Reporting a useful bug
 

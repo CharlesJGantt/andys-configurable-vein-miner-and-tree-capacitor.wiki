@@ -4,7 +4,7 @@
 
 Welcome to the complete user guide for **Andy's Configurable Vein Miner and Tree Capacitor**.
 
-Current release: **2.1.0**  
+Current release: **2.2.1**  
 Minimum Minecraft Bedrock version: **1.26.30**
 
 The add-on lets a crouching player mine connected blocks in a paced wave. It supports ore veins, tree trunks, attached leaves, and 67 independently selectable material groups. All 72 settings are off by default, so activating the pack alone never changes block breaking.
@@ -13,7 +13,7 @@ The add-on lets a crouching player mine connected blocks in a paced wave. It sup
 
 Minecraft limits one pack manifest to 50 setting elements. The single `.mcaddon` therefore installs a **Main Pack (1 of 2)** and a **Required Block Settings companion (2 of 2)**. Keep both active and use the gear button on both entries. This is one add-on; the companion contains settings only and does not run another mining engine.
 
-## Quick start
+## Quick start for local worlds and Realms
 
 1. Import the `.mcaddon` with Minecraft.
 2. Activate the main behavior pack and confirm its Required Block Settings companion is also active.
@@ -25,6 +25,8 @@ Minecraft limits one pack manifest to 50 setting elements. The single `.mcaddon`
 
 A visible `|` is on; `O` is off.
 
+Hosted Bedrock Dedicated Server administrators do not need gear-icon access. Use `/scriptevent andy_vmtc:config` as an in-game operator or `scriptevent andy_vmtc:help` in the hosted server console. See [[Dedicated Server Configuration|Dedicated-Server-Configuration]].
+
 ## User guide
 
 - [[Getting Started|Getting-Started]] — installation, activation, updating, controls, and a first test
@@ -32,6 +34,7 @@ A visible `|` is on; `O` is off.
 - [[Supported Blocks and Tools|Supported-Blocks-and-Tools]] — every configurable group and its tool
 - [[Durability, Drops, and Performance|Durability-Drops-and-Performance]] — enchantments, sounds, timing, safety caps, and gravity blocks
 - [[Compatibility and Troubleshooting|Compatibility-and-Troubleshooting]] — platforms, Realms, companion add-ons, symptoms, and fixes
+- [[Dedicated Server Configuration|Dedicated-Server-Configuration]] — operator menu, hosted console commands, permissions, persistence, and migration
 - [[License and Creator Permissions|License-and-Creator-Permissions]] — player, server, Realm, and content-creator permissions
 
 ## Download and support

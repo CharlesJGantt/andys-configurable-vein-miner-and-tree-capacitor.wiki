@@ -2,7 +2,7 @@
 
 ## Default behavior
 
-Version 2.1.0 contains 72 settings: 3 mining categories, 2 behavior/safety controls, and 67 material groups. Every one defaults to off. Activating the pack without enabling a material changes nothing.
+Version 2.2.1 contains 72 settings: 3 mining categories, 2 behavior/safety controls, and 67 material groups. Every one defaults to off. Activating the pack without enabling a material changes nothing.
 
 The settings are split across two linked entries because Bedrock limits one manifest to 50 elements. Main Pack (1 of 2) contains 49 elements; Required Block Settings (2 of 2) contains 30. Open the gear button on both entries to configure the complete list.
 
@@ -78,6 +78,8 @@ These limits reduce large same-tick bursts, but the add-on can still change many
 
 ## World-wide settings
 
-The behavior-pack configuration belongs to the world, not to an individual player. If Stone is enabled, any player in that world can trigger it while crouching with the correct pickaxe. Server and Realm owners should select settings appropriate for all members.
+The effective configuration belongs to the world, not to an individual player. If Stone is enabled, any player in that world can trigger it while crouching with the correct pickaxe. Server and Realm owners should select settings appropriate for all members.
+
+Local worlds and Realms use the two behavior-pack gear pages by default. A dedicated-server administrator can create a persistent world override through the operator menu or hosted console without gear-icon access. Once created, that override controls all 72 settings until an administrator resets it. Reset restores the behavior-pack configuration already stored in the world—normally all off for a new hosted installation, or the selections saved before a configured world was uploaded. See [[Dedicated Server Configuration|Dedicated-Server-Configuration]].
 
 See [[Supported Blocks and Tools|Supported-Blocks-and-Tools]] for every group.
